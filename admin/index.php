@@ -347,6 +347,7 @@ $salesReport = ($tab === 'reports') ? build_sales_report($pdo, $reportPeriod) : 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
   <title>Dashboard Admin — <?= e(APP_NAME) ?></title>
   <link rel="icon" type="image/png" href="<?= e(base_url('assets/images/logo-tutu-bakes.png')) ?>">
   <link rel="preconnect" href="https://fonts.googleapis.com">

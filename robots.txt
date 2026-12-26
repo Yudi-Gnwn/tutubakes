@@ -1,0 +1,17 @@
+# Tutu Bakes — robots.txt
+# Mencegah area internal & admin diindeks mesin pencari
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /config/
+Disallow: /database/
+Disallow: /includes/
+Disallow: /scripts/
+Disallow: /uploads/
+Disallow: /tutubakes/admin/
+Disallow: /tutubakes/api/
+Disallow: /tutubakes/config/
+Disallow: /tutubakes/database/
+Disallow: /tutubakes/includes/
+Disallow: /tutubakes/scripts/
+Disallow: /tutubakes/uploads/

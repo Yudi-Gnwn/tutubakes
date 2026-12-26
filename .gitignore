@@ -1,0 +1,29 @@
+# =====================================================================
+# Tutu Bakes — .gitignore
+# Mencegah file sensitif, bukti transfer pelanggan & sampah lokal masuk Git
+# =====================================================================
+
+# Bukti transfer pelanggan (tetap simpan .htaccess pengamannya)
+uploads/payments/*
+!uploads/payments/.htaccess
+
+# Environment & konfigurasi lokal opsional
+.env
+.env.*
+config/config.local.php
+
+# File sementara & log
+*.log
+*.tmp
+*.bak
+*_tmp*.sql
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp

@@ -52,7 +52,6 @@ $waFooterUrl = build_whatsapp_url('Halo ' . APP_NAME . ', saya ingin memesan kue
           </li>
           <li><?= e(APP_HOURS) ?></li>
           <li>Instagram: <a href="<?= e(APP_INSTAGRAM_URL) ?>" target="_blank" rel="noopener noreferrer"><?= e(APP_INSTAGRAM) ?></a></li>
-          <li><a href="<?= e(base_url('admin/login.php')) ?>" class="admin-subtle-link">Area Admin</a></li>
         </ul>
       </div>
     </div>

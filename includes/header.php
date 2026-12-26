@@ -61,17 +61,21 @@ $isAdminNav      = is_admin_logged_in();
         <a href="<?= e(base_url('form-pesanan.php')) ?>" class="nav-link<?= $activeNav === 'order' ? ' is-active' : '' ?>">Pesan</a>
         <a href="<?= e(base_url('saya.php')) ?>" class="nav-link<?= $activeNav === 'track' ? ' is-active' : '' ?>">Cek Pesanan</a>
         <a href="<?= e(base_url('kontak.php')) ?>" class="nav-link<?= $activeNav === 'contact' ? ' is-active' : '' ?>">Kontak</a>
-        <a href="<?= e(base_url($isAdminNav ? 'admin/index.php' : 'admin/login.php')) ?>" class="nav-link nav-link-admin-mobile"><?= $isAdminNav ? 'Dashboard Admin' : 'Login Admin' ?></a>
+        <?php if ($isAdminNav): ?>
+          <a href="<?= e(base_url('admin/index.php')) ?>" class="nav-link nav-link-admin-mobile">Dashboard Admin</a>
+        <?php endif; ?>
       </nav>
 
       <div class="nav-actions">
-        <a href="<?= e(base_url($isAdminNav ? 'admin/index.php' : 'admin/login.php')) ?>" class="admin-nav-btn" aria-label="<?= $isAdminNav ? 'Buka Dashboard Admin' : 'Login Admin' ?>">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-          </svg>
-          <span><?= $isAdminNav ? 'Dashboard' : 'Login Admin' ?></span>
-        </a>
+        <?php if ($isAdminNav): ?>
+          <a href="<?= e(base_url('admin/index.php')) ?>" class="admin-nav-btn" aria-label="Buka Dashboard Admin">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Dashboard</span>
+          </a>
+        <?php endif; ?>
         <a href="<?= e(base_url('form-pesanan.php')) ?>" class="cart-chip" id="navCartLink" aria-label="Lihat keranjang pesanan">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
